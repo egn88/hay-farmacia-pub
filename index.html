@@ -32,7 +32,7 @@
         .then(r => (r.ok ? r.json() : Promise.reject(new Error('latest.json: HTTP ' + r.status))));
       window.__latest.catch(() => {}); // load.ts handles it; this only silences the unhandled rejection
     </script>
-    <script type="module" crossorigin src="/assets/index-DsYTgQqA.js"></script>
+    <script type="module" crossorigin src="/assets/index-BbyNAgnG.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DGfhFSPD.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
@@ -71,7 +71,13 @@
       </div>
       <div id="sheet-scroll" class="sheet-scroll">
         <div id="sheet-body" class="sheet-body">
-          <noscript><p class="lead">Esta app necesita JavaScript para el mapa. Sin él, consulta las <a href="/farmacias-de-guardia/">farmacias de guardia por provincia</a>.</p></noscript>
+          <!-- In the first paint on purpose: it is the largest text on screen, and while it was drawn by
+               the script it could only appear after the data had loaded (LCP about 5 s on a phone).
+               The script keeps it through the loading state and the welcome draws the same text, so
+               the first paint stays the largest one. Same text as copy.welcomeBody. -->
+          <p class="lead js-only">Necesitamos tu ubicación para ordenar las farmacias por distancia. No la guardamos ni la enviamos a ningún sitio.</p>
+          <div class="pulse-row js-only"><span class="cross lit pulse"></span></div>
+          <noscript><style>.js-only { display: none; }</style><p class="lead">Esta app necesita JavaScript para el mapa. Sin él, consulta las <a href="/farmacias-de-guardia/">farmacias de guardia por provincia</a>.</p></noscript>
         </div>
         <section class="site-links site-intro">
           <h2>Farmacias de guardia hoy, cerca de ti</h2>
