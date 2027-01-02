@@ -1,8 +1,8 @@
 # Hay farmacia
 
-> Farmacias de guardia abiertas hoy en España, por municipio, con horario, dirección, teléfono y ruta. Los turnos se recogen cada día de los colegios oficiales de farmacéuticos y las consejerías de sanidad, y cubren 46 provincias y 1773 farmacias de guardia hoy y mañana.
+> Farmacias de guardia abiertas hoy en España, por municipio, con horario, dirección, teléfono y ruta. Los turnos se recogen cada día de los colegios oficiales de farmacéuticos y las consejerías de sanidad, y cubren 46 provincias y 1757 farmacias de guardia hoy y mañana.
 
-Los datos se actualizan dos veces al día (última actualización: 2 de enero a las 07:37). Cada página de municipio abre con la respuesta directa —qué farmacia está de guardia, dónde y a qué hora— y después el detalle de cada turno.
+Los datos se actualizan dos veces al día (última actualización: 2 de enero a las 15:44). Cada página de municipio abre con la respuesta directa —qué farmacia está de guardia, dónde y a qué hora— y después el detalle de cada turno.
 
 Aviso importante: los turnos pueden cambiar a última hora y algunas provincias solo publican sus guardias en PDF, así que no aparecen aquí. Antes de desplazarse de noche conviene llamar a la farmacia para confirmar. Una "guardia localizada" significa que el farmacéutico atiende previo aviso telefónico, no que la puerta esté abierta.
 
@@ -42,14 +42,14 @@ Aviso importante: los turnos pueden cambiar a última hora y algunas provincias 
 - [Las Palmas](https://hayfarmacia.es/farmacias-de-guardia/las-palmas/): 31 municipios con guardia publicada hoy o mañana, de 32 con farmacia.
 - [León](https://hayfarmacia.es/farmacias-de-guardia/leon/): 0 municipios con guardia publicada hoy o mañana, de 83 con farmacia.
 - [Lleida](https://hayfarmacia.es/farmacias-de-guardia/lleida/): 1 municipios con guardia publicada hoy o mañana, de 47 con farmacia.
-- [Madrid](https://hayfarmacia.es/farmacias-de-guardia/madrid/): 58 municipios con guardia publicada hoy o mañana, de 161 con farmacia.
-- [Málaga](https://hayfarmacia.es/farmacias-de-guardia/malaga/): 31 municipios con guardia publicada hoy o mañana, de 85 con farmacia.
+- [Madrid](https://hayfarmacia.es/farmacias-de-guardia/madrid/): 56 municipios con guardia publicada hoy o mañana, de 161 con farmacia.
+- [Málaga](https://hayfarmacia.es/farmacias-de-guardia/malaga/): 32 municipios con guardia publicada hoy o mañana, de 85 con farmacia.
 - [Melilla](https://hayfarmacia.es/farmacias-de-guardia/melilla/): 1 municipios con guardia publicada hoy o mañana, de 1 con farmacia.
 - [Murcia](https://hayfarmacia.es/farmacias-de-guardia/murcia/): 49 municipios con guardia publicada hoy o mañana, de 77 con farmacia.
 - [Navarra](https://hayfarmacia.es/farmacias-de-guardia/navarra/): 29 municipios con guardia publicada hoy o mañana, de 115 con farmacia.
 - [Ourense](https://hayfarmacia.es/farmacias-de-guardia/ourense/): 0 municipios con guardia publicada hoy o mañana, de 14 con farmacia.
 - [Pontevedra](https://hayfarmacia.es/farmacias-de-guardia/pontevedra/): 32 municipios con guardia publicada hoy o mañana, de 35 con farmacia.
-- [Salamanca](https://hayfarmacia.es/farmacias-de-guardia/salamanca/): 16 municipios con guardia publicada hoy o mañana, de 93 con farmacia.
+- [Salamanca](https://hayfarmacia.es/farmacias-de-guardia/salamanca/): 11 municipios con guardia publicada hoy o mañana, de 93 con farmacia.
 - [Segovia](https://hayfarmacia.es/farmacias-de-guardia/segovia/): 5 municipios con guardia publicada hoy o mañana, de 36 con farmacia.
 - [Sevilla](https://hayfarmacia.es/farmacias-de-guardia/sevilla/): 37 municipios con guardia publicada hoy o mañana, de 104 con farmacia.
 - [Soria](https://hayfarmacia.es/farmacias-de-guardia/soria/): 7 municipios con guardia publicada hoy o mañana, de 20 con farmacia.
